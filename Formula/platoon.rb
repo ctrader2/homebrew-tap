@@ -1,25 +1,25 @@
 class Platoon < Formula
   desc "A terminal app for running and managing Claude Code and Codex sessions: every conversation in one list, projects with notes, tasks run by squads"
   homepage "https://github.com/ctrader2/platoon"
-  version "1.5.2"
+  version "1.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ctrader2/platoon/releases/download/v1.5.2/platoon-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "3f17440fdf2f131451af3e51f87124ebfdc6e145a4a49462cc29c9d0b7475e43"
+      url "https://github.com/ctrader2/platoon/releases/download/v1.6.0/platoon-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "6afb38e4cb4b8c515e25a4780387373776f8ff38817aef726e756d3c222715cb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctrader2/platoon/releases/download/v1.5.2/platoon-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "c8d64219c327020ce60c666bbe8e3ea6c2da13d35a6823e61c9dbd2c6a222b7f"
+      url "https://github.com/ctrader2/platoon/releases/download/v1.6.0/platoon-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "234ca1620e9d49f0db3943dd9f2e7492ebe1c795361a1d395fb979d6f2123278"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ctrader2/platoon/releases/download/v1.5.2/platoon-tui-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "7cd65fc5f2ba8627464f33446c818017219227a3a266b464a7c167a1856d240f"
+      url "https://github.com/ctrader2/platoon/releases/download/v1.6.0/platoon-tui-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "fdddeca5ef1b8366c4557a99a64ebc79c842a44d9f172f51c1dfa1b453953719"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctrader2/platoon/releases/download/v1.5.2/platoon-tui-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "bbeddb8b27d6e01c4ae84cc1d9e8c44de447b28a90dd633dce8d3763f5af7b8a"
+      url "https://github.com/ctrader2/platoon/releases/download/v1.6.0/platoon-tui-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "442f7af29b727b40a62090c3bcbee1d89446584a5ca57181cc13505b61f653db"
     end
   end
   license "MIT"
